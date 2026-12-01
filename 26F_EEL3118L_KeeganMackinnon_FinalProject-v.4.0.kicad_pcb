@@ -10954,7 +10954,8 @@
 		(effects
 			(font
 				(size 2.032 2.032)
-				(thickness 0.3)
+				(thickness 0.5)
+				(bold yes)
 			)
 			(justify left bottom mirror)
 		)
@@ -10966,7 +10967,7 @@
 		(effects
 			(font
 				(size 2.032 2.032)
-				(thickness 0.3)
+				(thickness 0.5)
 				(bold yes)
 			)
 			(justify bottom mirror)
